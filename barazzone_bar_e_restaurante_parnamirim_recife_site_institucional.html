@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barazzone Bar e Restaurante | Parnamirim, Recife - PE</title>
+  <meta name="description" content="Barazzone Bar e Restaurante (Parnamirim Bar e Restaurante LTDA - CNPJ: 45.381.310/0001-31). Bar, restaurante e pizzas artesanais na Rua Padre Roma, 718 — Parnamirim, Recife - PE." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              DEFAULT: '#0C0A09',
+              card: '#161210',
+              elevated: '#1E1815',
+            },
+            borderwarm: '#2B231F',
+            bordo: {
+              DEFAULT: '#9F1239',
+              bright: '#BE123C',
+              soft: 'rgba(159, 18, 57, 0.16)',
+            },
+            gold: {
+              DEFAULT: '#D97706',
+              bright: '#F59E0B',
+              soft: 'rgba(217, 119, 6, 0.14)',
+            },
+            parchment: {
+              DEFAULT: '#F5EFEA',
+              muted: '#B8ADA4',
+              subtle: '#8A7E75',
+            }
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            glowbordo: '0 14px 36px -12px rgba(159, 18, 57, 0.55)',
+            glowgold: '0 12px 30px -12px rgba(217, 119, 6, 0.45)',
+            carddark: '0 18px 42px -18px rgba(0, 0, 0, 0.75)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0C0A09;
+      color: #F5EFEA;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .hero-ambient {
+      background-color: #0C0A09;
+      background-image:
+        radial-gradient(circle at 82% 20%, rgba(159, 18, 57, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 14% 80%, rgba(217, 119, 6, 0.12) 0%, transparent 45%),
+        radial-gradient(rgba(217, 119, 6, 0.06) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 30px 30px;
+    }
+
+    .card-bz {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-bz:hover {
+      transform: translateY(-4px);
+      border-color: rgba(217, 119, 6, 0.55);
+      box-shadow: 0 20px 40px -16px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(159, 18, 57, 0.25);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-bordo-bright selection:text-white">
+
+  <!-- ==================== 1. HEADER FIXO COM GLASSMORPHISM ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-obsidian/80 backdrop-blur-md border-b border-borderwarm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+      <!-- Logotipo / Monograma Exclusivo SVG "BZ" -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-bordo to-[#4C0519] flex items-center justify-center border border-gold/55 group-hover:border-gold-bright transition-colors duration-300 shadow-glowbordo">
+          <svg class="w-8 h-8" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="39" height="39" rx="10" stroke="#F59E0B" stroke-width="1.2" stroke-opacity="0.7" />
+            <!-- Monograma BZ refinado em dourado -->
+            <path d="M11 13.5H18.2C20.6 13.5 22 14.9 22 16.9C22 18.6 21 19.8 19.3 20.3C21.3 20.7 22.6 22.1 22.6 24.1C22.6 26.6 20.7 28.5 18 28.5H11V13.5ZM14.2 19.4H17.4C18.5 19.4 19.1 18.7 19.1 17.6C19.1 16.5 18.5 15.9 17.4 15.9H14.2V19.4ZM14.2 26.1H17.7C19 26.1 19.6 25.3 19.6 24C19.6 22.7 19 21.8 17.6 21.8H14.2V26.1Z" fill="#F5EFEA" />
+            <path d="M24.8 15.8L33 15.8L25.4 26.2L33.2 26.2V28.5H23.2L30.8 18.1H24.8V15.8Z" fill="#F59E0B" />
+            <line x1="11" y1="32.2" x2="33" y2="32.2" stroke="#F59E0B" stroke-width="1.2" stroke-opacity="0.65" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display text-xl sm:text-2xl font-bold tracking-wide text-parchment leading-none">
+            Barazzone
+          </span>
+          <span class="block text-[10px] tracking-[0.26em] text-gold-bright uppercase mt-1 font-semibold">
+            Bar &amp; Restaurante
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-parchment-muted">
+        <a href="#sobre" class="hover:text-gold-bright transition-colors">Sobre</a>
+        <a href="#cardapio" class="hover:text-gold-bright transition-colors">Cardápio</a>
+        <a href="#reservas" class="hover:text-gold-bright transition-colors">Reservas</a>
+        <a href="#localizacao" class="hover:text-gold-bright transition-colors">Localização</a>
+      </nav>
+
+      <!-- Botão Reservar Mesa + Menu Mobile -->
+      <div class="flex items-center gap-3">
+        <button onclick="openReservationModal('Reserva de Mesa', 'Mesa para Jantar / Happy Hour')" class="bg-gradient-to-r from-bordo to-bordo-bright hover:from-bordo-bright hover:to-bordo text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-xl border border-gold/40 transition shadow-glowbordo cursor-pointer">
+          Reservar Mesa
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir menu" class="lg:hidden p-2.5 rounded-xl border border-borderwarm bg-obsidian-card text-parchment hover:border-gold transition">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-obsidian-card border-b border-borderwarm px-6 py-5 space-y-2 text-sm shadow-carddark">
+      <a href="#sobre" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-parchment hover:bg-bordo-soft hover:text-gold-bright transition">Sobre</a>
+      <a href="#cardapio" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-parchment hover:bg-bordo-soft hover:text-gold-bright transition">Cardápio</a>
+      <a href="#reservas" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-parchment hover:bg-bordo-soft hover:text-gold-bright transition">Reservas</a>
+      <a href="#localizacao" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-medium text-parchment hover:bg-bordo-soft hover:text-gold-bright transition">Localização</a>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="inicio" class="hero-ambient pt-32 pb-20 lg:pt-40 lg:pb-28 border-b border-borderwarm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Coluna Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-bordo-soft border border-bordo/45 text-gold-bright text-xs font-semibold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-gold-bright animate-pulse"></span>
+            Parnamirim • Recife - PE • Desde 2022
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.85rem] font-bold leading-[1.1] text-parchment">
+            Alta coquetelaria, <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-bright via-gold to-rose-400 italic">gastronomia artesanal</span> e noites memoráveis.
+          </h1>
+
+          <p class="text-parchment-muted text-base sm:text-lg max-w-2xl leading-relaxed">
+            O <strong class="text-parchment font-semibold">Barazzone Bar e Restaurante</strong> combina pizzas de fermentação artesanal, petiscos autorais, pratos marcantes e uma carta exclusiva de drinks no coração de <strong class="text-parchment font-semibold">Parnamirim, Recife - PE</strong>.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="#cardapio" class="bg-gradient-to-r from-gold to-gold-bright hover:from-gold-bright hover:to-gold text-obsidian font-bold px-7 py-4 rounded-xl transition shadow-glowgold flex items-center gap-2.5">
+              <span>Ver Cardápio</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <button onclick="openReservationModal('Reserva de Mesa', 'Mesa para Jantar / Happy Hour')" class="px-7 py-4 rounded-xl border border-borderwarm bg-obsidian-card hover:border-gold text-parchment font-semibold transition flex items-center gap-2.5 cursor-pointer">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Fazer Reserva / Pedido
+            </button>
+          </div>
+
+          <!-- Indicadores Rápidos -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-borderwarm max-w-xl">
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-parchment">CNPJ Ativo</p>
+              <p class="text-xs text-parchment-subtle mt-0.5">45.381.310/0001-31</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-gold-bright">Cadastur</p>
+              <p class="text-xs text-parchment-subtle mt-0.5">Registro Oficial</p>
+            </div>
+            <div>
+              <p class="font-display text-lg sm:text-xl font-bold text-parchment">Parnamirim</p>
+              <p class="text-xs text-parchment-subtle mt-0.5">Recife - PE</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão Lateral Elegante -->
+        <div class="lg:col-span-5">
+          <div class="bg-obsidian-card border border-borderwarm rounded-3xl p-7 sm:p-9 shadow-carddark relative overflow-hidden">
+            <div class="absolute -top-16 -right-16 w-48 h-48 bg-bordo/25 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-16 -left-16 w-44 h-44 bg-gold/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col items-center text-center border border-borderwarm rounded-2xl p-6 sm:p-7 bg-obsidian/60">
+              <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-bordo to-[#4C0519] border border-gold/60 flex items-center justify-center mb-4 shadow-glowbordo">
+                <svg class="w-14 h-14" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+                  <rect x="2.5" y="2.5" width="39" height="39" rx="10" stroke="#F59E0B" stroke-width="1.3" stroke-opacity="0.75" />
+                  <path d="M11 13.5H18.2C20.6 13.5 22 14.9 22 16.9C22 18.6 21 19.8 19.3 20.3C21.3 20.7 22.6 22.1 22.6 24.1C22.6 26.6 20.7 28.5 18 28.5H11V13.5ZM14.2 19.4H17.4C18.5 19.4 19.1 18.7 19.1 17.6C19.1 16.5 18.5 15.9 17.4 15.9H14.2V19.4ZM14.2 26.1H17.7C19 26.1 19.6 25.3 19.6 24C19.6 22.7 19 21.8 17.6 21.8H14.2V26.1Z" fill="#F5EFEA" />
+                  <path d="M24.8 15.8L33 15.8L25.4 26.2L33.2 26.2V28.5H23.2L30.8 18.1H24.8V15.8Z" fill="#F59E0B" />
+                  <line x1="11" y1="32.2" x2="33" y2="32.2" stroke="#F59E0B" stroke-width="1.2" stroke-opacity="0.7" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <span class="text-[11px] uppercase tracking-[0.26em] text-gold-bright font-bold">Bar • Restaurante • Pizzaria</span>
+              <h2 class="font-display text-2xl font-bold text-parchment mt-1">
+                Barazzone Bar e Restaurante
+              </h2>
+              <p class="text-xs text-parchment-muted mt-1">
+                Rua Padre Roma, 718 — Parnamirim, Recife - PE
+              </p>
+
+              <div class="w-full h-px bg-borderwarm my-5"></div>
+
+              <div class="w-full space-y-2.5 text-left text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <span class="text-parchment-subtle">Terça a Domingo</span>
+                  <span class="text-parchment font-semibold">17:00 às 00:00</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-parchment-subtle">Sáb e Dom (Almoço)</span>
+                  <span class="text-parchment font-semibold">A partir das 12:00</span>
+                </div>
+                <div class="flex justify-between gap-2 pt-1">
+                  <span class="text-parchment-subtle">Contato Único</span>
+                  <a href="tel:+558134414141" class="text-gold-bright hover:underline font-bold">(81) 3441-4141</a>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-parchment-subtle">E-mail</span>
+                  <a href="mailto:contato@barazzone.com.br" class="text-parchment hover:text-gold-bright font-medium truncate max-w-[190px]">contato@barazzone.com.br</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative z-10 mt-4 flex items-center justify-between text-xs text-parchment-subtle px-1">
+              <span class="font-mono">CEP 52060-060</span>
+              <button onclick="openReservationModal('Reserva de Mesa', 'Mesa para Jantar / Happy Hour')" class="text-gold-bright hover:text-parchment font-bold transition cursor-pointer">
+                Reservar agora &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SOBRE & 4 PILARES ==================== -->
+  <section id="sobre" class="py-20 lg:py-24 border-b border-borderwarm bg-obsidian-card/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <div class="lg:col-span-5 space-y-5 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.26em] text-gold-bright">Nossa História</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-parchment leading-tight">
+            Um refúgio gastronômico no coração de Parnamirim.
+          </h2>
+          <p class="text-parchment-muted leading-relaxed">
+            Inaugurado em <strong class="text-parchment font-semibold">21 de fevereiro de 2022</strong>, o <strong class="text-parchment font-semibold">Barazzone Bar e Restaurante (Parnamirim Bar e Restaurante LTDA)</strong> nasceu na <strong class="text-parchment font-semibold">Rua Padre Roma, 718</strong> com o propósito de oferecer encontros memoráveis em Recife.
+          </p>
+          <p class="text-parchment-muted leading-relaxed">
+            Com registro oficial no <strong class="text-gold-bright font-semibold">Cadastur</strong> na categoria Restaurante, Cafeteria, Bar e Similares, unimos serviço atencioso, ambiente intimista e um cardápio pensado para compartilhar boa comida e drinks autorais.
+          </p>
+        </div>
+
+        <!-- 4 Pilares -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5 reveal">
+          <div class="bg-obsidian-card border border-borderwarm rounded-2xl p-6 card-bz">
+            <div class="w-11 h-11 rounded-xl bg-bordo-soft border border-bordo/40 text-gold-bright flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L3 20h18L12 2zm0 7v4m0 4h.01" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-parchment mb-2">Cozinha &amp; Massas Artesanais</h3>
+            <p class="text-sm text-parchment-muted leading-relaxed">
+              Pizzas de longa fermentação, massas frescas e ingredientes selecionados preparados com rigor técnico e sabor autêntico.
+            </p>
+          </div>
+
+          <div class="bg-obsidian-card border border-borderwarm rounded-2xl p-6 card-bz">
+            <div class="w-11 h-11 rounded-xl bg-gold-soft border border-gold/40 text-gold-bright flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 2h8l-4 9v11m-3 0h6" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-parchment mb-2">Carta de Drinks &amp; Bar</h3>
+            <p class="text-sm text-parchment-muted leading-relaxed">
+              Coquetelaria clássica e autoral, chopp gelado, vinhos selecionados e opções refrescantes sem álcool.
+            </p>
+          </div>
+
+          <div class="bg-obsidian-card border border-borderwarm rounded-2xl p-6 card-bz">
+            <div class="w-11 h-11 rounded-xl bg-bordo-soft border border-bordo/40 text-gold-bright flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-parchment mb-2">Ambiente em Parnamirim</h3>
+            <p class="text-sm text-parchment-muted leading-relaxed">
+              Localização privilegiada na Rua Padre Roma, com atmosfera acolhedora, iluminação intimista e música na medida certa.
+            </p>
+          </div>
+
+          <div class="bg-obsidian-card border border-borderwarm rounded-2xl p-6 card-bz">
+            <div class="w-11 h-11 rounded-xl bg-gold-soft border border-gold/40 text-gold-bright flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-parchment mb-2">Eventos &amp; Confraternizações</h3>
+            <p class="text-sm text-parchment-muted leading-relaxed">
+              Estrutura para aniversários, jantares corporativos e celebrações de grupos com atendimento personalizado.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CARDÁPIO INTERATIVO FILTRÁVEL ==================== -->
+  <section id="cardapio" class="py-20 lg:py-24 border-b border-borderwarm bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.26em] text-gold-bright">Cardápio Artesanal</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-parchment mt-2">
+          Sabores pensados para compartilhar
+        </h2>
+        <p class="text-parchment-muted text-sm sm:text-base mt-3">
+          Filtre por categoria em tempo real e clique em <strong class="text-gold-bright">Pedir / Reservar</strong> para abrir sua solicitação com o item pré-selecionado.
+        </p>
+
+        <!-- Botões de Filtro -->
+        <div class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-obsidian-card border border-borderwarm">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-bordo to-bordo-bright text-white transition cursor-pointer">
+            Todos
+          </button>
+          <button data-filter="pizzas" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-parchment-muted hover:text-gold-bright transition cursor-pointer">
+            Pizzas &amp; Massas
+          </button>
+          <button data-filter="petiscos" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-parchment-muted hover:text-gold-bright transition cursor-pointer">
+            Petiscos &amp; Entradas
+          </button>
+          <button data-filter="pratos" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-parchment-muted hover:text-gold-bright transition cursor-pointer">
+            Pratos da Casa
+          </button>
+          <button data-filter="drinks" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-parchment-muted hover:text-gold-bright transition cursor-pointer">
+            Drinks &amp; Bebidas
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid de 8 Cards -->
+      <div id="menuGrid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Card 1 -->
+        <article data-category="pizzas" class="menu-card reveal bg-obsidian-card border border-gold/45 rounded-2xl p-6 flex flex-col justify-between card-bz relative">
+          <span class="absolute -top-3 right-4 bg-gradient-to-r from-gold to-gold-bright text-obsidian text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+            Assinatura
+          </span>
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-400 font-bold">Pizzas &amp; Massas</span>
+            <h3 class="font-display text-xl font-bold text-parchment mt-2.5">Pizza Margherita Speciale</h3>
+            <p class="text-sm text-parchment-muted mt-2 leading-relaxed">
+              Massa artesanal de longa fermentação, molho pelati italiano, muçarela de búfala, manjericão fresco e azeite extravirgem.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-borderwarm flex items-center justify-between gap-2">
+            <span class="font-display text-base font-bold text-gold-bright">R$ 68,00*</span>
+            <button onclick="openReservationModal('Pedido Retirada', 'Pizza Margherita Speciale')" class="text-xs font-bold text-parchment hover:text-gold-bright flex items-center gap-1 cursor-pointer">
+              Pedir / Reservar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="pizzas" class="menu-card reveal bg-obsidian-card border border-borderwarm rounded-2xl p-6 flex flex-col justify-between card-bz">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-400 font-bold">Pizzas &amp; Massas</span>
+            <h3 class="font-display text-xl font-bold text-parchment mt-2.5">Pizza Parma &amp; Rúcula</h3>
+            <p class="text-sm text-parchment-muted mt-2 leading-relaxed">
+              Base leve e crocante coberta com queijo brie derretido, presunto de Parma fatiado fino, rúcula fresca e lascas de parmesão.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-borderwarm flex items-center justify-between gap-2">
+            <span class="font-display text-base font-bold text-gold-bright">R$ 84,00*</span>
+            <button onclick="openReservationModal('Pedido Retirada', 'Pizza Parma & Rúcula')" class="text-xs font-bold text-parchment hover:text-gold-bright flex items-center gap-1 cursor-pointer">
+              Pedir / Reservar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="petiscos" class="menu-card reveal bg-obsidian-card border border-borderwarm rounded-2xl p-6 flex flex-col justify-between card-bz">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-gold-bright font-bold">Petiscos &amp; Entradas</span>
+            <h3 class="font-display text-xl font-bold text-parchment mt-2.5">Camarão Crocante ao Alho</h3>
+            <p class="text-sm text-parchment-muted mt-2 leading-relaxed">
+              Camarões empanados na farinha panko servidos com aioli cítrico de limão-siciliano e ervas finas.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-borderwarm flex items-center justify-between gap-2">
+            <span class="font-display text-base font-bold text-gold-bright">R$ 72,00*</span>
+            <button onclick="openReservationModal('Reserva de Mesa', 'Camarão Crocante ao Alho')" class="text-xs font-bold text-parchment hover:text-gold-bright flex items-center gap-1 cursor-pointer">
+              Pedir / Reservar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="petiscos" class="menu-card reveal bg-obsidian-card border border-borderwarm rounded-2xl p-6 flex flex-col justify-between card-bz">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-gold-bright font-bold">Petiscos &amp; Entradas</span>
+            <h3 class="font-display text-xl font-bold text-parchment mt-2.5">Burrata Barazzone</h3>
+            <p class="text-sm text-parchment-muted mt-2 leading-relaxed">
+              Burrata cremosa sobre cama de tomates confitados, pesto artesanal da casa e torradas de fermentação natural.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-borderwarm flex items-center justify-between gap-2">
+            <span class="font-display text-base font-bold text-gold-bright">R$ 64,00*</span>
+            <button onclick="openReservationModal('Reserva de Mesa', 'Burrata Barazzone')" class="text-xs font-bold text-parchment hover:text-gold-bright flex items-center gap-1 cursor-pointer">
+              Pedir / Reservar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article data-category="pratos" class="menu-card reveal bg-obsidian-card border border-borderwarm rounded-2xl p-6 flex flex-col justify-between card-bz">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-400 font-bold">Pratos da Casa</span>
+            <h3 class="font-display text-xl font-bold text-parchment mt-2.5">Filé ao Molho de Vinho Tinto</h3>
+            <p class="text-sm text-parchment-muted mt-2 leading-relaxed">
+              Medalhão de filé mignon grelhado servido com redução de vinho tinto, risoto de parmesão e ervas frescas.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-borderwarm flex items-center justify-between gap-2">
+            <span class="font-display text-base font-bold text-gold-bright">R$ 92,00*</span>
+            <button onclick="openReservationModal('Reserva de Mesa', 'Filé ao Molho de Vinho Tinto')" class="text-xs font-bold text-parchment hover:text-gold-bright flex items-center gap-1 cursor-pointer">
+              Pedir / Reservar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article data-category="pratos" class="menu-card reveal bg-obsidian-card border border-borderwarm rounded-2xl p-6 flex flex-col justify-between card-bz">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-rose-400 font-bold">Pratos da Casa</span>
+            <h3 class="font-display text-xl font-bold text-parchment mt-2.5">Salmão Grelhado com Legumes</h3>
+            <p class="text-sm text-parchment-muted mt-2 leading-relaxed">
+              Posta de salmão selada na manteiga de ervas acompanhada de legumes salteados e purê de mandioquinha.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-borderwarm flex items-center justify-between gap-2">
+            <span class="font-display text-base font-bold text-gold-bright">R$ 89,00*</span>
+            <button onclick="openReservationModal('Reserva de Mesa', 'Salmão Grelhado com Legumes')" class="text-xs font-bold text-parchment hover:text-gold-bright flex items-center gap-1 cursor-pointer">
+              Pedir / Reservar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article data-category="drinks" class="menu-card reveal bg-obsidian-card border border-borderwarm rounded-2xl p-6 flex flex-col justify-between card-bz">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-gold-bright font-bold">Drinks &amp; Bebidas</span>
+            <h3 class="font-display text-xl font-bold text-parchment mt-2.5">Barazzone Negroni</h3>
+            <p class="text-sm text-parchment-muted mt-2 leading-relaxed">
+              Releitura da casa com gin artesanal, vermute rosso, bitter italiano e infusão sutil de laranja-baía.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-borderwarm flex items-center justify-between gap-2">
+            <span class="font-display text-base font-bold text-gold-bright">R$ 36,00*</span>
+            <button onclick="openReservationModal('Reserva de Mesa', 'Barazzone Negroni')" class="text-xs font-bold text-parchment hover:text-gold-bright flex items-center gap-1 cursor-pointer">
+              Pedir / Reservar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article data-category="drinks" class="menu-card reveal bg-obsidian-card border border-borderwarm rounded-2xl p-6 flex flex-col justify-between card-bz">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-gold-bright font-bold">Drinks &amp; Bebidas</span>
+            <h3 class="font-display text-xl font-bold text-parchment mt-2.5">Parnamirim Spritz</h3>
+            <p class="text-sm text-parchment-muted mt-2 leading-relaxed">
+              Drink refrescante e tropical com espumante brut, aperitivo cítrico, toque de frutas vermelhas e água com gás.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-borderwarm flex items-center justify-between gap-2">
+            <span class="font-display text-base font-bold text-gold-bright">R$ 34,00*</span>
+            <button onclick="openReservationModal('Reserva de Mesa', 'Parnamirim Spritz')" class="text-xs font-bold text-parchment hover:text-gold-bright flex items-center gap-1 cursor-pointer">
+              Pedir / Reservar <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="text-center text-xs text-parchment-subtle mt-8">
+        * Valores estimados para referência. Consulte a disponibilidade e o cardápio atualizado do dia ao finalizar sua reserva ou pedido.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== 5. RESERVAS & PEDIDOS RÁPIDOS ==================== -->
+  <section id="reservas" class="py-20 lg:py-24 border-b border-borderwarm bg-obsidian-card/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.26em] text-gold-bright">Reservas &amp; Pedidos</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-parchment mt-2">
+          Garanta sua mesa ou faça seu pedido
+        </h2>
+        <p class="text-parchment-muted text-sm sm:text-base mt-2">
+          Gere um protocolo exclusivo (<span class="font-mono font-bold text-gold-bright">BZ-XXXX</span>), copie o resumo ou envie diretamente pelo nosso WhatsApp oficial.
+        </p>
+      </div>
+
+      <div class="bg-obsidian-card border border-borderwarm rounded-3xl p-6 sm:p-9 shadow-carddark">
+        <form id="quickReservationForm" class="space-y-4" novalidate>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quickName" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1.5">Nome *</label>
+              <input type="text" id="quickName" required placeholder="Seu nome completo" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold" />
+            </div>
+            <div>
+              <label for="quickPhone" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1.5">Telefone / WhatsApp *</label>
+              <input type="tel" id="quickPhone" required placeholder="(81) 99999-9999" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quickType" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1.5">Tipo de Solicitação *</label>
+              <select id="quickType" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold">
+                <option value="Reserva de Mesa">Reserva de Mesa</option>
+                <option value="Pedido Retirada">Pedido Retirada</option>
+                <option value="Evento / Confraternização">Evento / Confraternização</option>
+              </select>
+            </div>
+            <div>
+              <label for="quickItem" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1.5">Item de Interesse *</label>
+              <select id="quickItem" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold">
+                <option value="Mesa para Jantar / Happy Hour">Mesa para Jantar / Happy Hour</option>
+                <option value="Pizza Margherita Speciale">Pizza Margherita Speciale</option>
+                <option value="Pizza Parma & Rúcula">Pizza Parma &amp; Rúcula</option>
+                <option value="Camarão Crocante ao Alho">Camarão Crocante ao Alho</option>
+                <option value="Burrata Barazzone">Burrata Barazzone</option>
+                <option value="Filé ao Molho de Vinho Tinto">Filé ao Molho de Vinho Tinto</option>
+                <option value="Salmão Grelhado com Legumes">Salmão Grelhado com Legumes</option>
+                <option value="Barazzone Negroni">Barazzone Negroni</option>
+                <option value="Parnamirim Spritz">Parnamirim Spritz</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="quickDateTime" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1.5">Data / Horário Desejado *</label>
+              <input type="text" id="quickDateTime" required placeholder="Ex: Sexta às 20:00 (4 pessoas)" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold" />
+            </div>
+            <div>
+              <label for="quickNotes" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1.5">Observações *</label>
+              <input type="text" id="quickNotes" required placeholder="Ex: Mesa próxima à janela, aniversário..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold" />
+            </div>
+          </div>
+
+          <div id="quickError" class="hidden p-3.5 rounded-xl bg-bordo-soft border border-bordo/60 text-rose-200 text-xs font-semibold"></div>
+
+          <button type="submit" class="w-full bg-gradient-to-r from-bordo to-bordo-bright hover:from-bordo-bright hover:to-bordo text-white font-bold py-3.5 rounded-xl border border-gold/40 transition shadow-glowbordo cursor-pointer">
+            Gerar Protocolo BZ-XXXX
+          </button>
+        </form>
+
+        <!-- Resultado do Protocolo -->
+        <div id="quickResultBox" class="hidden mt-6 p-5 rounded-2xl bg-obsidian border border-gold/40 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-display text-lg font-bold text-parchment">Solicitação Registrada</span>
+            <span id="quickProtocolBadge" class="px-3 py-1 rounded-full bg-gold text-obsidian font-mono text-xs font-bold"></span>
+          </div>
+
+          <pre id="quickFormattedSummary" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-parchment-muted bg-obsidian-card p-4 rounded-xl border border-borderwarm leading-relaxed"></pre>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="copySummary('quickFormattedSummary', 'quickCopyFeedback')" class="px-4 py-2.5 rounded-xl border border-borderwarm bg-obsidian-card hover:border-gold text-parchment text-xs font-bold transition cursor-pointer">
+                Copiar Solicitação
+              </button>
+              <button type="button" onclick="sendSummaryToWhatsApp('quickFormattedSummary')" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition cursor-pointer">
+                Enviar pelo WhatsApp
+              </button>
+            </div>
+            <span id="quickCopyFeedback" class="text-xs text-emerald-400 font-bold hidden">Solicitação copiada!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. LOCALIZAÇÃO & CONTATO ==================== -->
+  <section id="localizacao" class="py-20 lg:py-24 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.26em] text-gold-bright">Localização &amp; Contato</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-parchment mt-2">
+          Esperamos você em Parnamirim, Recife - PE
+        </h2>
+        <p class="text-parchment-muted text-sm sm:text-base mt-2">
+          Venha viver a experiência Barazzone na Rua Padre Roma ou fale conosco pelo canal oficial.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 reveal">
+        <!-- Endereço -->
+        <div class="p-6 rounded-2xl bg-obsidian-card border border-borderwarm card-bz flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-gold-bright font-bold">Endereço Oficial</p>
+            <p class="font-display text-xl font-bold text-parchment mt-2">Rua Padre Roma, 718</p>
+            <p class="text-sm text-parchment-muted mt-1">Parnamirim — Recife - PE</p>
+            <p class="text-xs text-parchment-subtle mt-0.5">CEP 52060-060</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Padre+Roma,+718,+Parnamirim,+Recife+-+PE,+52060-060" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-gold-bright hover:text-parchment transition">
+            <span>Traçar Rota no Google Maps</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14h14v-7" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Contato Único -->
+        <div class="p-6 rounded-2xl bg-obsidian-card border border-borderwarm card-bz flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-gold-bright font-bold">Telefone / WhatsApp Único</p>
+            <p class="font-display text-2xl font-bold text-parchment mt-2">(81) 3441-4141</p>
+            <p class="text-sm text-parchment-muted mt-1">Reservas de mesas, eventos, confraternizações e retiradas.</p>
+          </div>
+          <a href="https://wa.me/558134414141" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-emerald-400 hover:underline">
+            <span>Conversar no WhatsApp &rarr;</span>
+          </a>
+        </div>
+
+        <!-- E-mail & Horários -->
+        <div class="p-6 rounded-2xl bg-obsidian-card border border-borderwarm card-bz flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-wider text-gold-bright font-bold">E-mail &amp; Horários</p>
+            <a href="mailto:contato@barazzone.com.br" class="font-semibold text-parchment mt-2 block hover:text-gold-bright transition break-all text-sm">
+              contato@barazzone.com.br
+            </a>
+            <p class="text-sm text-parchment-muted mt-3">
+              <strong class="text-parchment">Terça a Domingo:</strong> 17:00 às 00:00
+            </p>
+            <p class="text-xs text-parchment-subtle mt-1">
+              Sábados e Domingos aberto também no almoço a partir das 12:00.
+            </p>
+          </div>
+          <span class="mt-4 text-xs text-parchment-subtle">Cadastur • Aberto em 21/02/2022</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. RODAPÉ CORPORATIVO ==================== -->
+  <footer class="bg-obsidian-card border-t border-borderwarm text-parchment-muted py-12 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-borderwarm">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-bordo to-[#4C0519] border border-gold/50 flex items-center justify-center">
+            <svg class="w-7 h-7" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="39" height="39" rx="10" stroke="#F59E0B" stroke-width="1.2" stroke-opacity="0.7" />
+              <path d="M11 13.5H18.2C20.6 13.5 22 14.9 22 16.9C22 18.6 21 19.8 19.3 20.3C21.3 20.7 22.6 22.1 22.6 24.1C22.6 26.6 20.7 28.5 18 28.5H11V13.5ZM14.2 19.4H17.4C18.5 19.4 19.1 18.7 19.1 17.6C19.1 16.5 18.5 15.9 17.4 15.9H14.2V19.4ZM14.2 26.1H17.7C19 26.1 19.6 25.3 19.6 24C19.6 22.7 19 21.8 17.6 21.8H14.2V26.1Z" fill="#F5EFEA" />
+              <path d="M24.8 15.8L33 15.8L25.4 26.2L33.2 26.2V28.5H23.2L30.8 18.1H24.8V15.8Z" fill="#F59E0B" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display text-lg font-bold text-parchment tracking-wide">Barazzone Bar e Restaurante</span>
+            <p class="text-parchment-subtle mt-0.5">Gastronomia artesanal, drinks autorais e pizzas em Parnamirim, Recife - PE.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-6 font-medium text-parchment">
+          <a href="#sobre" class="hover:text-gold-bright transition">Sobre</a>
+          <a href="#cardapio" class="hover:text-gold-bright transition">Cardápio</a>
+          <a href="#reservas" class="hover:text-gold-bright transition">Reservas</a>
+          <a href="#localizacao" class="hover:text-gold-bright transition">Localização</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between gap-4 leading-relaxed">
+        <div>
+          <p class="text-parchment font-semibold">
+            Parnamirim Bar e Restaurante LTDA (Barazzone Bar e Restaurante) — CNPJ: 45.381.310/0001-31
+          </p>
+          <p class="text-parchment-subtle mt-0.5">
+            Rua Padre Roma, 718 — Parnamirim, Recife - PE, CEP 52060-060 • Cadastur: Restaurante, Cafeteria, Bar e Similares • Contato: (81) 3441-4141 • contato@barazzone.com.br
+          </p>
+        </div>
+        <p class="sm:text-right text-parchment-subtle">
+          &copy; <span id="currentYear"></span> Barazzone Bar e Restaurante. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 8. MODAL INTERATIVO DE RESERVA / PEDIDO ==================== -->
+  <div id="reservationModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-obsidian-card border border-borderwarm rounded-3xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl max-h-[92vh] overflow-y-auto">
+      <button onclick="closeReservationModal()" aria-label="Fechar modal" class="absolute top-4 right-4 text-parchment-subtle hover:text-parchment p-1.5 rounded-xl hover:bg-obsidian transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.26em] text-gold-bright font-bold">Reserva / Pedido</span>
+      <h3 class="font-display text-2xl font-bold text-parchment mt-1">Barazzone Bar e Restaurante</h3>
+      <p class="text-xs text-parchment-subtle mt-1 mb-5">Gere seu protocolo exclusivo BZ-XXXX e envie diretamente pelo WhatsApp.</p>
+
+      <form id="modalReservationForm" class="space-y-3.5" novalidate>
+        <div>
+          <label for="modalName" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1">Nome *</label>
+          <input type="text" id="modalName" required placeholder="Seu nome completo" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold" />
+        </div>
+
+        <div>
+          <label for="modalPhone" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1">Telefone / WhatsApp *</label>
+          <input type="tel" id="modalPhone" required placeholder="(81) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold" />
+        </div>
+
+        <div>
+          <label for="modalType" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1">Tipo *</label>
+          <select id="modalType" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold">
+            <option value="Reserva de Mesa">Reserva de Mesa</option>
+            <option value="Pedido Retirada">Pedido Retirada</option>
+            <option value="Evento / Confraternização">Evento / Confraternização</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modalItem" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1">Item de Interesse *</label>
+          <select id="modalItem" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold">
+            <option value="Mesa para Jantar / Happy Hour">Mesa para Jantar / Happy Hour</option>
+            <option value="Pizza Margherita Speciale">Pizza Margherita Speciale</option>
+            <option value="Pizza Parma & Rúcula">Pizza Parma &amp; Rúcula</option>
+            <option value="Camarão Crocante ao Alho">Camarão Crocante ao Alho</option>
+            <option value="Burrata Barazzone">Burrata Barazzone</option>
+            <option value="Filé ao Molho de Vinho Tinto">Filé ao Molho de Vinho Tinto</option>
+            <option value="Salmão Grelhado com Legumes">Salmão Grelhado com Legumes</option>
+            <option value="Barazzone Negroni">Barazzone Negroni</option>
+            <option value="Parnamirim Spritz">Parnamirim Spritz</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modalDateTime" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1">Data / Horário *</label>
+          <input type="text" id="modalDateTime" required placeholder="Ex: Sábado às 20:30 (2 pessoas)" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold" />
+        </div>
+
+        <div>
+          <label for="modalNotes" class="block text-xs uppercase tracking-wider text-parchment-subtle font-bold mb-1">Observações *</label>
+          <input type="text" id="modalNotes" required placeholder="Preferência de mesa, restrições..." class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-borderwarm text-parchment text-sm focus:outline-none focus:border-gold" />
+        </div>
+
+        <div id="modalError" class="hidden p-3 rounded-xl bg-bordo-soft border border-bordo/60 text-rose-200 text-xs font-semibold"></div>
+
+        <button type="submit" class="w-full bg-gradient-to-r from-bordo to-bordo-bright hover:from-bordo-bright hover:to-bordo text-white font-bold py-3 rounded-xl border border-gold/40 transition shadow-glowbordo cursor-pointer">
+          Gerar Protocolo BZ-XXXX
+        </button>
+      </form>
+
+      <!-- Resultado no Modal -->
+      <div id="modalResultBox" class="hidden mt-5 p-4 rounded-2xl bg-obsidian border border-gold/40 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-display text-base font-bold text-parchment">Protocolo Confirmado</span>
+          <span id="modalProtocolBadge" class="px-2.5 py-0.5 rounded-full bg-gold text-obsidian font-mono text-xs font-bold"></span>
+        </div>
+        <pre id="modalFormattedSummary" class="whitespace-pre-wrap font-sans text-xs text-parchment-muted bg-obsidian-card p-3 rounded-xl border border-borderwarm leading-relaxed"></pre>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="copySummary('modalFormattedSummary', 'modalCopyFeedback')" class="px-3.5 py-2 rounded-xl border border-borderwarm bg-obsidian-card hover:border-gold text-parchment text-xs font-bold transition cursor-pointer">
+              Copiar Solicitação
+            </button>
+            <button type="button" onclick="sendSummaryToWhatsApp('modalFormattedSummary')" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition cursor-pointer">
+              Enviar pelo WhatsApp
+            </button>
+          </div>
+          <span id="modalCopyFeedback" class="text-[11px] text-emerald-400 font-bold hidden">Copiado!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+  <script>
+    // Número oficial único de contato/WhatsApp do Barazzone Bar e Restaurante
+    const WHATSAPP_NUMBER = '558134414141';
+
+    // Ano dinâmico no rodapé
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Filtro em tempo real do cardápio
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const menuCards = document.querySelectorAll('.menu-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-gradient-to-r', 'from-bordo', 'to-bordo-bright', 'text-white', 'font-bold');
+          b.classList.add('text-parchment-muted', 'font-medium');
+        });
+        btn.classList.add('bg-gradient-to-r', 'from-bordo', 'to-bordo-bright', 'text-white', 'font-bold');
+        btn.classList.remove('text-parchment-muted', 'font-medium');
+
+        const filter = btn.getAttribute('data-filter');
+        menuCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Controle do Modal de Reserva / Pedido
+    const reservationModal = document.getElementById('reservationModal');
+    const modalTypeSelect = document.getElementById('modalType');
+    const modalItemSelect = document.getElementById('modalItem');
+
+    function openReservationModal(typeValue, itemValue) {
+      if (typeValue && modalTypeSelect) {
+        modalTypeSelect.value = typeValue;
+      }
+      if (itemValue && modalItemSelect) {
+        modalItemSelect.value = itemValue;
+      }
+      document.getElementById('modalError').classList.add('hidden');
+      document.getElementById('modalResultBox').classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      reservationModal.classList.remove('hidden');
+      reservationModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeReservationModal() {
+      reservationModal.classList.add('hidden');
+      reservationModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    reservationModal.addEventListener('click', (e) => {
+      if (e.target === reservationModal) closeReservationModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !reservationModal.classList.contains('hidden')) {
+        closeReservationModal();
+      }
+    });
+
+    // Gerador de protocolo exclusivo BZ-XXXX
+    function buildProtocol(name, phone, type, item, dateTime, notes) {
+      const protocol = 'BZ-' + Math.floor(1000 + Math.random() * 9000);
+      const summary =
+        `BARAZZONE BAR E RESTAURANTE\n` +
+        `Parnamirim Bar e Restaurante LTDA | CNPJ: 45.381.310/0001-31\n` +
+        `Protocolo: ${protocol}\n` +
+        `Nome: ${name}\n` +
+        `Telefone/WhatsApp: ${phone}\n` +
+        `Tipo: ${type}\n` +
+        `Item de Interesse: ${item}\n` +
+        `Data/Horário: ${dateTime}\n` +
+        `Observações: ${notes}\n` +
+        `Endereço: Rua Padre Roma, 718 — Parnamirim, Recife - PE`;
+      return { protocol, summary };
+    }
+
+    // Submissão do formulário rápido
+    document.getElementById('quickReservationForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('quickName').value.trim();
+      const phone = document.getElementById('quickPhone').value.trim();
+      const type = document.getElementById('quickType').value;
+      const item = document.getElementById('quickItem').value;
+      const dateTime = document.getElementById('quickDateTime').value.trim();
+      const notes = document.getElementById('quickNotes').value.trim();
+      const errorBox = document.getElementById('quickError');
+
+      if (name.length < 2 || !phone || !dateTime || !notes) {
+        errorBox.textContent = 'Por favor, preencha todos os campos obrigatórios para gerar seu protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('quickCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildProtocol(name, phone, type, item, dateTime, notes);
+
+      document.getElementById('quickProtocolBadge').textContent = protocol;
+      document.getElementById('quickFormattedSummary').textContent = summary;
+      document.getElementById('quickResultBox').classList.remove('hidden');
+    });
+
+    // Submissão do modal
+    document.getElementById('modalReservationForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const type = modalTypeSelect.value;
+      const item = modalItemSelect.value;
+      const dateTime = document.getElementById('modalDateTime').value.trim();
+      const notes = document.getElementById('modalNotes').value.trim();
+      const errorBox = document.getElementById('modalError');
+
+      if (name.length < 2 || !phone || !dateTime || !notes) {
+        errorBox.textContent = 'Por favor, preencha todos os campos obrigatórios para gerar seu protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildProtocol(name, phone, type, item, dateTime, notes);
+
+      document.getElementById('modalProtocolBadge').textContent = protocol;
+      document.getElementById('modalFormattedSummary').textContent = summary;
+      document.getElementById('modalResultBox').classList.remove('hidden');
+    });
+
+    // Copiar resumo com 1 clique
+    function copySummary(preElementId, feedbackElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const feedback = document.getElementById(feedbackElementId);
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        feedback.textContent = 'Solicitação copiada!';
+        feedback.classList.remove('hidden');
+      } catch (err) {
+        feedback.textContent = 'Selecione o texto acima para copiar.';
+        feedback.classList.remove('hidden');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Enviar resumo formatado direto para o WhatsApp
+    function sendSummaryToWhatsApp(preElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const encoded = encodeURIComponent(`Olá, Barazzone Bar e Restaurante! Gostaria de confirmar a seguinte solicitação:\n\n${text}`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Animação suave ao rolar a página
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(el => el.classList.add('active'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
